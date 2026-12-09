@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3",
-  "url": "https://github.com/SungBinChoi1/tickr/releases/download/v1.0.3/shorts-studio-setup-1.0.3.exe",
-  "notes": "1.0.3"
+  "version": "1.0.4",
+  "url": "https://github.com/SungBinChoi1/tickr/releases/download/v1.0.4/shorts-studio-setup-1.0.4.exe",
+  "notes": "1.0.4 — 영상 만들기 실패(hour must be in 0..23) 수정, 썸네일 자동 저장"
 }
