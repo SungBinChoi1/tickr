@@ -1,5 +1,5 @@
 {
-  "version": "1.0.4",
-  "url": "https://github.com/SungBinChoi1/tickr/releases/download/v1.0.4/shorts-studio-setup-1.0.4.exe",
-  "notes": "1.0.4 — 영상 만들기 실패(hour must be in 0..23) 수정, 썸네일 자동 저장"
+  "version": "1.0.5",
+  "url": "https://github.com/SungBinChoi1/tickr/releases/download/v1.0.5/shorts-studio-setup-1.0.5.exe",
+  "notes": "1.0.5 — 텔레그램 올리기 버튼을 공개/일부공개 둘로 나눔"
 }
